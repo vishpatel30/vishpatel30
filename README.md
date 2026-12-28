@@ -2,10 +2,10 @@
 
 ### Tech Lead for data analytics platforms
 
-I lead a team of 11–12 engineers building cloud-based analytics products that turn business data into dashboards people use every day. I have 7+ years of experience across banking, telecom, FMCG, auto and retail, working mostly with React, Node.js, TypeScript and AWS.
+I lead a team of 11–12 engineers building cloud-based analytics products that turn business data into dashboards people use every day. I have 8+ years of experience across banking, telecom, FMCG, auto and retail, working mostly with React, Node.js, TypeScript and AWS.
 
 📍 Ahmedabad, India  
-🏢 Senior Analyst and Tech Lead at Accenture  
+🏢 Tech Lead (Senior Analyst band) at Accenture  
 🎓 Certified Azure AI Engineer, working toward the Anthropic Associate certificate  
 🌐 Portfolio: [vishpatel30.github.io](https://vishpatel30.github.io)  
 ✉️ [vishsoni30@gmail.com](mailto:vishsoni30@gmail.com)
@@ -72,7 +72,7 @@ _Described at a high level because the code and data are private._
 
 | Project | What it is | Impact |
 | --- | --- | --- |
-| **Small finance bank analytics dashboard** | Dashboard suite for Credit Card, Branch Banking and Digital Marketing | 20+ dashboards, 100+ KPIs, 100+ users onboarded, 12+ developers led |
+| **Small finance bank analytics dashboard** | Dashboard suite for Credit Card, Branch Banking and Digital Marketing | 20+ dashboards, 100+ KPIs, 100+ users onboarded, 11–12 developers led |
 | **Catalog Planner** (banking) | Campaign scheduling with Creator, Approver and Assignee roles | Approval workflows and cohort filtering |
 | **Live SR Request Analyser** (telecom) | Real-time service request analytics | Outlier detection with D3.js charts |
 | **DA CockPit** (FMCG) | Multilingual, mobile-friendly sales dashboard | Region-wise KPI widgets and localisation |
@@ -94,5 +94,5 @@ Client projects are described at a high level because the code and data are priv
 ## Let’s connect
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishsoni30@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishwa-soni-b434a484/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2B4ACB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vishpatel30.github.io)
